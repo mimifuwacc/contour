@@ -72,6 +72,7 @@ content
   .command("publish")
   .description("Publish article assets to the configured R2 bucket")
   .option("--no-activate", "Publish this revision without changing the active content revision")
+  .option("--force-upload", "Upload all content assets even when their keys already exist in R2")
   .action(publishContent);
 
 const web = program.command("web").description("Work with the bundled mimifuwa.cc website");
@@ -94,7 +95,9 @@ for (const action of ["dev", "build", "deploy"] as const) {
     });
 }
 
-async function publishContent(publishOptions: { activate: boolean } = { activate: true }) {
+async function publishContent(
+  publishOptions: { activate: boolean; forceUpload?: boolean } = { activate: true },
+) {
   const configFile = join(bundledSiteRoot, "vite.config.ts");
   const loaded = await loadConfigFromFile(
     { command: "build", mode: "production" },
@@ -203,7 +206,9 @@ async function publishContent(publishOptions: { activate: boolean } = { activate
     const payloadAssets = await Promise.all(
       payload.map(async (file) => ({ file, key: `content/assets/${await hashFile(file.file)}` })),
     );
-    const assets = await getExistingContentAssets(accountId, bucket, env, payloadAssets);
+    const assets = publishOptions.forceUpload
+      ? new Set<string>()
+      : await getExistingContentAssets(accountId, bucket, env, payloadAssets);
     const manifest: Record<string, { key: string }> = {};
     const uploaded = new Set<string>();
     let reused = 0;

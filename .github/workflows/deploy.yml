@@ -11,6 +11,11 @@ on:
         description: Git ref of the content to deploy
         required: true
         type: string
+      force_upload:
+        description: Re-upload every content asset, including objects already in R2
+        required: false
+        default: false
+        type: boolean
     secrets:
       cloudflare_api_token:
         description: Cloudflare API token used to deploy the Worker
@@ -85,10 +90,16 @@ jobs:
       - name: Publish content assets
         working-directory: content
         env:
+          FORCE_UPLOAD: ${{ inputs.force_upload }}
           CONTENT_DIR: ${{ github.workspace }}/content/articles
           CONTENT_DATA_DIR: ${{ github.workspace }}/content/data
           OG_IMAGE_CACHE_DIR: ${{ runner.temp }}/og-image-cache
-        run: vp exec -- contour content publish
+        run: |
+          if [[ "$FORCE_UPLOAD" == "true" ]]; then
+            vp exec -- contour content publish --force-upload
+          else
+            vp exec -- contour content publish
+          fi
 
       - name: Deploy SSG site
         working-directory: content
