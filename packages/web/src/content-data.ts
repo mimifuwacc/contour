@@ -37,7 +37,20 @@ const sortByDate = (entries: OxContentEntry[]) =>
     })
     .map(({ entry }) => entry);
 export const rewriteContentAssetUrls = (html: string) => {
-  const withLocalAssets = html.replace(
+  const withoutDevAssetPrefix = import.meta.env.DEV
+    ? html
+    : html.replace(
+        /(["'(])\/__mimifuwacc\/content-assets\/(assets\/(?:ox-content-[^"')\s]+|content\/[^"')\s]+))/g,
+        (_match, prefix: string, path: string) => {
+          const revision = __CONTENT_REVISION__;
+          const revisionParam = revision
+            ? `${path.includes("?") ? "&" : "?"}revision=${encodeURIComponent(revision)}`
+            : "";
+          return `${prefix}/api/content/assets/${path}${revisionParam}`;
+        },
+      );
+
+  const withLocalAssets = withoutDevAssetPrefix.replace(
     /(["'(])\/assets\/((?:ox-content-[^"')\s]+|content\/[^"')\s]+))/g,
     (_match, prefix: string, path: string) => {
       const revision = !import.meta.env.DEV ? __CONTENT_REVISION__ : "";

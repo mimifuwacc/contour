@@ -170,6 +170,7 @@ async function publishContent(
           sourceDir: resolve(options.srcDir),
           outputDir: outDir,
         },
+        assetBase: "/",
         resources: { dedupe: true },
         twitter: {
           fetch: true,
