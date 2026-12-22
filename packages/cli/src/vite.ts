@@ -91,6 +91,7 @@ export function mimifuwaccContentEmbeds(
     articleOgImages?: boolean;
     articleOgImageCredentials?: { accountId?: string; apiToken?: string };
     contentAssets?: { sourceDir: string; outputDir?: string };
+    assetBase?: string;
     resources?: ResourceOptions;
   } = {},
 ): Plugin {
@@ -106,7 +107,9 @@ export function mimifuwaccContentEmbeds(
     name: "mimifuwacc-content-embeds",
     configResolved(config) {
       if (!contentAssets) return;
-      isDevServer = config.command === "serve";
+      isDevServer = options.assetBase
+        ? options.assetBase === localContentAssetsPath
+        : config.command === "serve";
       const sourceDir = resolve(contentAssets.sourceDir);
       resourceOutputDir = contentAssets.outputDir
         ? resolve(contentAssets.outputDir)
@@ -217,7 +220,7 @@ export function mimifuwaccContentEmbeds(
               pages,
               srcDir: resolve(contentAssets.sourceDir),
               outDir: resourceOutputDir,
-              base: isDevServer ? localContentAssetsPath : "/",
+              base: options.assetBase ?? (isDevServer ? localContentAssetsPath : "/"),
               options: resolveResourcesOptions(options.resources ?? defaultResourceOptions),
               cacheDir: resourceCacheDir,
             });
