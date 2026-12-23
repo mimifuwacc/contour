@@ -1,4 +1,14 @@
 minimumReleaseAge: 4320
+minimumReleaseAgeExclude:
+  - "@ox-content/vite-plugin@3.16.1"
+  - "@ox-content/napi@3.16.1"
+  - "@ox-content/binding-darwin-arm64@3.16.1"
+  - "@ox-content/binding-darwin-x64@3.16.1"
+  - "@ox-content/binding-linux-arm64-gnu@3.16.1"
+  - "@ox-content/binding-linux-arm64-musl@3.16.1"
+  - "@ox-content/binding-linux-x64-gnu@3.16.1"
+  - "@ox-content/binding-linux-x64-musl@3.16.1"
+  - "@ox-content/binding-win32-x64-msvc@3.16.1"
 
 packages:
   - packages/cli
