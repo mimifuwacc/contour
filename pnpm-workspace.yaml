@@ -42,3 +42,5 @@ allowBuilds:
   puppeteer: true
   sharp: true
   workerd: true
+patchedDependencies:
+  "@ox-content/vite-plugin@3.16.1": patches/@ox-content__vite-plugin@3.16.1.patch
