@@ -19,8 +19,6 @@
       "matchPackageNames": [
         "vite",
         "vite-plus",
-        "vize",
-        "@vizejs/vite-plugin",
         "@voidzero-dev/vite-plus-core",
         "@voidzero-dev/vite-plus-test"
       ]
