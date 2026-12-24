@@ -6,7 +6,6 @@
   "internalChecksFilter": "strict",
   "semanticCommits": "enabled",
   "timezone": "Asia/Tokyo",
-  "schedule": ["* 0-5 * * 1"],
   "nix": {
     "enabled": true
   },
