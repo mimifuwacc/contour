@@ -35,7 +35,8 @@
       "matchUpdateTypes": ["patch", "minor"],
       "automerge": true,
       "automergeType": "pr",
-      "platformAutomerge": true
+      "automergeSchedule": ["* 0-5 * * 1"],
+      "platformAutomerge": false
     }
   ]
 }
