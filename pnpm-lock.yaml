@@ -193,9 +193,6 @@ catalogs:
 overrides:
   vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
 
-patchedDependencies:
-  '@ox-content/vite-plugin@3.16.1': acfb950c9802aa12bc371837fdd768ebdf894e57686805fd143226e60a56bdb3
-
 importers:
 
   .:
@@ -234,8 +231,8 @@ importers:
         specifier: ^1.61.0
         version: 1.94.0(vue@3.6.0-rc.20(typescript@7.0.2))
       '@ox-content/vite-plugin':
-        specifier: 3.16.1
-        version: 3.16.1(patch_hash=acfb950c9802aa12bc371837fdd768ebdf894e57686805fd143226e60a56bdb3)(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(@vue/compiler-sfc@3.6.0-rc.20)(csstype@3.2.4)(vue@3.6.0-rc.20(typescript@7.0.2))
+        specifier: 3.16.4
+        version: 3.16.4(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(@vue/compiler-sfc@3.6.0-rc.20)(csstype@3.2.4)(vue@3.6.0-rc.20(typescript@7.0.2))
       '@vizejs/vite-plugin':
         specifier: 0.925.0
         version: 0.925.0(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(rolldown@1.3.3)(vite-plus@1.11.1(@types/node@26.6.12)(@vitest/ui@5.1.2)(playwright@1.65.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(vue@3.6.0-rc.20(typescript@7.0.2))
@@ -291,8 +288,8 @@ importers:
         specifier: ^1.61.0
         version: 1.94.0(vue@3.6.0-rc.20(typescript@7.0.2))
       '@ox-content/vite-plugin':
-        specifier: 3.16.1
-        version: 3.16.1(patch_hash=acfb950c9802aa12bc371837fdd768ebdf894e57686805fd143226e60a56bdb3)(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(@vue/compiler-sfc@3.6.0-rc.20)(csstype@3.2.4)(vue@3.6.0-rc.20(typescript@7.0.2))
+        specifier: 3.16.4
+        version: 3.16.4(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(@vue/compiler-sfc@3.6.0-rc.20)(csstype@3.2.4)(vue@3.6.0-rc.20(typescript@7.0.2))
       '@vizejs/vite-plugin':
         specifier: 0.925.0
         version: 0.925.0(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(rolldown@1.3.3)(vite-plus@1.11.1(@types/node@26.6.12)(@vitest/ui@5.1.2)(playwright@1.65.1)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(vue@3.6.0-rc.20(typescript@7.0.2))
@@ -897,50 +894,50 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2
 
-  '@ox-content/binding-darwin-arm64@3.16.1':
-    resolution: {integrity: sha512-8v4bzXGacTGB6Dl2F93ZSphCQKnvnRiqJ72lj1Rzfv9TdThAvw+u25N0+gpsa4XXy6ccP0UUY30kafsHb5weMQ==}
+  '@ox-content/binding-darwin-arm64@3.16.4':
+    resolution: {integrity: sha512-0Yjnkkx/oel7ePGpLwNzw4PN83SJjcDsoQ5pChfkBXhIe0Q8KMa3u6v8CnqRP/JQ+tcPc6Fc5RlssS3VP3/QUQ==}
     cpu: [arm64]
     os: [darwin]
 
-  '@ox-content/binding-darwin-x64@3.16.1':
-    resolution: {integrity: sha512-5IP1+DwB6mXVv7DC3RIJ/EwNTKHSRBvM63Pr23RPx1V2ioxdAldqRpITD1tUR6Dp1SL/W2SJlzz4fdrAB3Appg==}
+  '@ox-content/binding-darwin-x64@3.16.4':
+    resolution: {integrity: sha512-vsthCqHAkmELSHHmnwv/X8cDckncR/VlkUsKP8/5oat5zGj4oO0NPphpg4qpwjUvkKpHsgi+JStSYuCO6Cf8PA==}
     cpu: [x64]
     os: [darwin]
 
-  '@ox-content/binding-linux-arm64-gnu@3.16.1':
-    resolution: {integrity: sha512-Xhcq8bg/ZTiMA9M2g35GIta6aWIz5/CuwiW8XTBzF5TlABCnUok3MgwbUwM7KpCsjpB6K39tN8IaI8V9UTzVoA==}
+  '@ox-content/binding-linux-arm64-gnu@3.16.4':
+    resolution: {integrity: sha512-KAUDZCbzydzVjfyYVrs8UkvSXHv6FyteI1t/N+IY/e90CW8FUpez02sKlJV17ITETbwGGKlYh0cDBeVukdY3cw==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@ox-content/binding-linux-arm64-musl@3.16.1':
-    resolution: {integrity: sha512-e2jE1IeKF7kPdIQ9N7o5m+1LZ5Y6EjEDxNSeaA7ycLrj/tvPuCItU80nfN/Xi5Sa5Cda+K6nOF0utTpc4mjX8Q==}
+  '@ox-content/binding-linux-arm64-musl@3.16.4':
+    resolution: {integrity: sha512-4E+Uryq80zgLanrvSii+7+m+BC+M9ktDMxoWkLc4dilX54+9XEkyB+Vsw/Li3rv8MjeKei6CdR7dALpvz5nr7Q==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@ox-content/binding-linux-x64-gnu@3.16.1':
-    resolution: {integrity: sha512-MiozacTunu4k5kHc5C79DWHP7dIAmHInOXnolo4qRVzcKM9DjS8Xke8HSqL3XcLNIt619h3tlzSrwev8KdmG3w==}
+  '@ox-content/binding-linux-x64-gnu@3.16.4':
+    resolution: {integrity: sha512-37Yz0TXm/y55/Lu8TrIUT5MwWwnkHMp6BqUCR0A50+YeSLG0Lth9ocj5Xs+U+EcoLPlWjIimXAy9wzWoUM4DRg==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@ox-content/binding-linux-x64-musl@3.16.1':
-    resolution: {integrity: sha512-Lde/MWWQ6hKUTBQITLAHdc9v70CUIJJNcbqkW/6usMVsAWpXSzl8wekX15TU1Mbqfi8SUQtT96jn/ZlScKxBdg==}
+  '@ox-content/binding-linux-x64-musl@3.16.4':
+    resolution: {integrity: sha512-6krEkbPItRgHL5/kUkR2P74pWWp599C4rzq1IiTF6KNup3n/Br5KMS/hPKtlHLqMHCRi78veKf36qWb/tVDOKQ==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@ox-content/binding-win32-x64-msvc@3.16.1':
-    resolution: {integrity: sha512-vO7NMplBwbfjB1nyUSA3e+aaucCOWSfKoKRoBpxE8zswNQhEP+R/ldTBH188tOMW5zlAVj+Fk5fVQU+k2gR5hA==}
+  '@ox-content/binding-win32-x64-msvc@3.16.4':
+    resolution: {integrity: sha512-IIrG3jXNbysKu91WESOY+Upham7Hy/NVr4Pu0KmIXWiZDX7cKR693SktGKtb09IcxTF6TIRujKfrBqXu7aaNAQ==}
     cpu: [x64]
     os: [win32]
 
-  '@ox-content/napi@3.16.1':
-    resolution: {integrity: sha512-YLP/4DCiDwccoCnOCI8K3kaZ12xRjCz2ymlaknB8LZfdihebB9M2hrKsc2ZeTYJAZaQp4qaelZq7Mdg8gwDt+w==}
+  '@ox-content/napi@3.16.4':
+    resolution: {integrity: sha512-8/+himt1Pf36lFvhIZ2GFkN+fKW0mXLAKVApsj64Scwy20cti24B28so32YG8/oVn+njWcXKSrPgJHtMndSJ8Q==}
 
-  '@ox-content/vite-plugin@3.16.1':
-    resolution: {integrity: sha512-DdgLlPEguaLdzpSgkiwuD+rnetRnX3dwBmnEdpCyc70KCNxXWsrO5M4wxHcySO8Bn9GAbpxY97X75WUN6rxtwA==}
+  '@ox-content/vite-plugin@3.16.4':
+    resolution: {integrity: sha512-yERGt3uhKmAB+gpX3LUbG50UCxQaLSfhILFjWkt4vtjdqq7yfdXs4o21BrENeWzikbh5XOeEAxDPiEBzxjINYA==}
     hasBin: true
     peerDependencies:
       '@solidjs/compiler': ^2.0.0-rc.9
@@ -4100,44 +4097,44 @@ snapshots:
       '@tybys/wasm-util': 0.10.5
     optional: true
 
-  '@ox-content/binding-darwin-arm64@3.16.1':
+  '@ox-content/binding-darwin-arm64@3.16.4':
     optional: true
 
-  '@ox-content/binding-darwin-x64@3.16.1':
+  '@ox-content/binding-darwin-x64@3.16.4':
     optional: true
 
-  '@ox-content/binding-linux-arm64-gnu@3.16.1':
+  '@ox-content/binding-linux-arm64-gnu@3.16.4':
     optional: true
 
-  '@ox-content/binding-linux-arm64-musl@3.16.1':
+  '@ox-content/binding-linux-arm64-musl@3.16.4':
     optional: true
 
-  '@ox-content/binding-linux-x64-gnu@3.16.1':
+  '@ox-content/binding-linux-x64-gnu@3.16.4':
     optional: true
 
-  '@ox-content/binding-linux-x64-musl@3.16.1':
+  '@ox-content/binding-linux-x64-musl@3.16.4':
     optional: true
 
-  '@ox-content/binding-win32-x64-msvc@3.16.1':
+  '@ox-content/binding-win32-x64-msvc@3.16.4':
     optional: true
 
-  '@ox-content/napi@3.16.1':
+  '@ox-content/napi@3.16.4':
     optionalDependencies:
-      '@ox-content/binding-darwin-arm64': 3.16.1
-      '@ox-content/binding-darwin-x64': 3.16.1
-      '@ox-content/binding-linux-arm64-gnu': 3.16.1
-      '@ox-content/binding-linux-arm64-musl': 3.16.1
-      '@ox-content/binding-linux-x64-gnu': 3.16.1
-      '@ox-content/binding-linux-x64-musl': 3.16.1
-      '@ox-content/binding-win32-x64-msvc': 3.16.1
+      '@ox-content/binding-darwin-arm64': 3.16.4
+      '@ox-content/binding-darwin-x64': 3.16.4
+      '@ox-content/binding-linux-arm64-gnu': 3.16.4
+      '@ox-content/binding-linux-arm64-musl': 3.16.4
+      '@ox-content/binding-linux-x64-gnu': 3.16.4
+      '@ox-content/binding-linux-x64-musl': 3.16.4
+      '@ox-content/binding-win32-x64-msvc': 3.16.4
 
-  '@ox-content/vite-plugin@3.16.1(patch_hash=acfb950c9802aa12bc371837fdd768ebdf894e57686805fd143226e60a56bdb3)(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(@vue/compiler-sfc@3.6.0-rc.20)(csstype@3.2.4)(vue@3.6.0-rc.20(typescript@7.0.2))':
+  '@ox-content/vite-plugin@3.16.4(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(terser@5.51.2)(typescript@7.0.2)(yaml@2.9.1))(@vue/compiler-sfc@3.6.0-rc.20)(csstype@3.2.4)(vue@3.6.0-rc.20(typescript@7.0.2))':
     dependencies:
       '@cspell/dict-de-de': 4.1.3
       '@cspell/dict-en_us': 4.4.43
       '@cspell/dict-fr-fr': 2.3.2
       '@cspell/dict-pl_pl': 3.0.8
-      '@ox-content/napi': 3.16.1
+      '@ox-content/napi': 3.16.4
       '@pierre/highlights': 0.5.1
       '@resvg/resvg-js': 2.6.2
       '@standard-schema/spec': 1.1.0
