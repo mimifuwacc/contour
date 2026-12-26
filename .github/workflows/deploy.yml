@@ -67,7 +67,7 @@ jobs:
           path: content
 
       - name: Setup Vite+
-        uses: voidzero-dev/setup-vp@v1.23.1
+        uses: voidzero-dev/setup-vp@v1.23.2
         with:
           working-directory: content
           cache: true
