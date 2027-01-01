@@ -3,6 +3,7 @@ import { fixtures } from "@/server-content";
 import { contentAsset } from "./worker/content-assets";
 import { ogImage } from "./worker/og-image";
 import { spotifyTracks, type SpotifyEnv } from "./worker/spotify";
+import { getHatenaPosts } from "./hatena-feed";
 
 interface Env extends SpotifyEnv {
   STORAGE: ContentBucket;
@@ -12,6 +13,7 @@ interface Env extends SpotifyEnv {
 export default {
   async fetch(request: Request, env: Env) {
     const url = new URL(request.url);
+    if (url.pathname === "/api/hatena-posts") return hatenaPosts(request);
     if (url.pathname === "/feed.xml") return rssFeed(url.origin);
     if (url.pathname === "/sitemap.xml") return sitemap(url.origin);
     if (url.pathname.startsWith("/api/content/assets/")) {
@@ -22,6 +24,15 @@ export default {
     return env.ASSETS.fetch(request);
   },
 };
+
+async function hatenaPosts(request: Request) {
+  if (request.method !== "GET") {
+    return new Response(null, { status: 405, headers: { allow: "GET" } });
+  }
+  return Response.json(await getHatenaPosts(), {
+    headers: { "cache-control": "public, max-age=0, s-maxage=600" },
+  });
+}
 
 function xml(value: string) {
   return value.replace(/[&<>"']/g, (character) => {
