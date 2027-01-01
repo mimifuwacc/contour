@@ -12,12 +12,12 @@
     "@lucide/vue": "^1.61.0",
     "@ox-content/vite-plugin": "3.16.4",
     "@vizejs/vite-plugin": "0.925.0",
-    "@vue/compiler-sfc": "3.6.0-rc.20",
+    "@vue/compiler-sfc": "3.6.0-rc.21",
     "cf": "1.2.0",
     "vite": "catalog:",
     "vite-plus": "catalog:",
     "vize": "0.925.0",
-    "vue": "3.6.0-rc.20"
+    "vue": "3.6.0-rc.21"
   },
   "devDependencies": {
     "@types/node": "^26.0.0"
