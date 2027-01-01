@@ -1,10 +1,23 @@
 <script setup lang="ts">
+import { onMounted, ref } from "vue";
 import { ArrowRight, ArrowUpRight } from "@lucide/vue";
 import SiteButton from "@/components/SiteButton.vue";
 import SiteSection from "@/components/SiteSection.vue";
 import type { PostSummary } from "@/types/post";
 
-defineProps<{ posts: PostSummary[] }>();
+const props = defineProps<{ posts: PostSummary[] }>();
+const posts = ref(props.posts);
+
+onMounted(async () => {
+  try {
+    const response = await fetch("/api/hatena-posts");
+    if (!response.ok) return;
+    const latest = (await response.json()) as PostSummary[];
+    if (latest.length) posts.value = latest;
+  } catch {
+    // Keep the server-rendered feed if the live refresh is unavailable.
+  }
+});
 
 const formatDate = (date?: string) => {
   if (!date) return "";

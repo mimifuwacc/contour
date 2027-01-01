@@ -44,7 +44,7 @@ export async function spotifyTracks(request: Request, env: SpotifyEnv) {
 
     const response = Response.json(tracks, {
       headers: {
-        "cache-control": "public, max-age=0, s-maxage=21600",
+        "cache-control": "public, max-age=0, s-maxage=600",
         "x-content-type-options": "nosniff",
       },
     });
